@@ -2,7 +2,9 @@ meta:
   environment: python
   toolchain:
     name: pip
-    version: 3.12
-  run:
-    scriptName: app.py
-    containerPort: 8000
+    version: "3.12"
+build:
+  requirementsPath: requirements.txt
+run:
+  scriptName: app.py
+  containerPort: 8000
